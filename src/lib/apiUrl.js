@@ -1,9 +1,9 @@
 /**
  * API base URL resolution.
  * - Development (vite dev): defaults to http://localhost:5000 when VITE_API_URL is unset.
- * - Production builds: set VITE_API_URL in CI/deploy (e.g. https://winzor.onrender.com).
+ * - Production builds: set VITE_API_URL in CI/deploy (e.g. https://win-gold-store-backend.onrender.com).
  */
-const FALLBACK_PRODUCTION_API_ROOT = 'https://winzor.onrender.com';
+const FALLBACK_PRODUCTION_API_ROOT = 'https://win-gold-store-backend.onrender.com';
 
 function resolveApiRoot(input) {
   const trimmed = String(input || '').trim();
